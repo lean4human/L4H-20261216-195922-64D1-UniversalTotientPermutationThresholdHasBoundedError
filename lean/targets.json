@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-195922-64D1-UniversalTotientPermutationThresholdHasBoundedError",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "fe881c637c77f05db8d335accc3acace9e956573fc364f38478bc4c037976bcc",
+      "source": {
+        "revision": "7505eef8102f25e33af7d0f5c1bcdf3584e76942",
+        "path": "README.md",
+        "sha256": "460a659424a5bc1a1abb23a0c2f70c812156761f475d0084e8c0f77d6616c778",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "Section 9, printed p. 82 (PDF p. 78), the paragraph on orderings of consecutive totients immediately before the definition of the totient counting function. The parenthetical strengthening on a bounded error term.",
+        "prior_credit": "Erdős and Graham suggested a bounded error as a strengthening. Theorem 1.5 of Pollack, Pomerance, and Treviño rules out even the positive leading term, and a bounded error would imply that leading term."
+      },
+      "reading": {
+        "en": {
+          "statement": "Do there exist real constants $c>0$ and $C\\ge0$ and a positive integer $N$ such that for every integer $n\\ge N$,\n$$\n\\bigl|F(n)-c\\log\\log\\log n\\bigr|\\le C?\n$$",
+          "title": "Bounded error for the universal totient permutation threshold (Erdős Problem 415)",
+          "value": "This fixes a single error bound for all sufficiently large cutoffs."
+        },
+        "zh": {
+          "statement": "是否存在实数常数 $c>0$、$C\\ge0$ 和正整数 $N$，使得对每个整数 $n\\ge N$ 都有\n$$\n\\bigl|F(n)-c\\log\\log\\log n\\bigr|\\le C?\n$$",
+          "title": "连续欧拉函数值全排列阈值的有界误差（埃尔德什第 415 题）",
+          "value": "该命题要求对所有充分大的截点使用同一个误差上界。"
+        }
+      }
+    }
+  }
 }
